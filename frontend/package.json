@@ -1,11 +1,11 @@
-
 {
   "name": "fraudurl-dashboard",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1"
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
