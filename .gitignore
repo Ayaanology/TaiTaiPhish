@@ -1,0 +1,113 @@
+# ==================================================
+# Research environment and downloaded data
+# ==================================================
+
+/data/
+/.cache/
+/.venv/
+/venv/
+/laya_repo/
+/env.sh
+
+# ==================================================
+# Python virtual environments
+# ==================================================
+
+.venv/
+venv/
+ENV/
+env/
+
+# ==================================================
+# Python cache, build and test artifacts
+# ==================================================
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# ==================================================
+# Node.js dependencies and frontend builds
+# ==================================================
+
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# ==================================================
+# Local databases
+# ==================================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================================================
+# Environment variables and secrets
+# ==================================================
+
+.env
+.env.*
+!.env.example
+
+# ==================================================
+# General build artifacts
+# ==================================================
+
+/build/
+/dist/
+build/
+dist/
+
+# ==================================================
+# Fraud URL tool cache and generated output
+# ==================================================
+
+.fraudurl_cache/
+*.fraudurl.csv
+*.fraudurl.jsonl
+
+# Keep example CSV files
+!/examples/*.fraudurl.csv
+
+# ==================================================
+# Large experiment outputs and generated models
+# ==================================================
+
+/results/**/*.npz
+/results/**/*.pkl
+/results/models/
+/results/benchmark/output_audit_1m.json
+/results/benchmark/standalone_equivalence.json
+/experiments/logs/
+
+# ==================================================
+# Research scripts and internal documentation
+# ==================================================
+
+/experiments/*.sh
+/docs/research/
+/docs/report_draft_sections.md
+
+# ==================================================
+# Operating system files
+# ==================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================================================
+# IDE and editor settings
+# ==================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
