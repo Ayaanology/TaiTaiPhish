@@ -20,7 +20,7 @@ import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-REPO = "amruth112/fraudurl-detector"
+REPO = "Ayaanology/TaiTaiPhish"
 FENCE = re.compile(r"^\s{0,3}(`{3,}|~{3,})(.*)$")
 MERMAID = re.compile(r"\s*mermaid\b", re.I)
 LOCAL = r"(?!https?:|mailto:|#|/)"          # a relative path inside the repository

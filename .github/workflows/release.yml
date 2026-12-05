@@ -54,7 +54,7 @@ jobs:
           v = sys.argv[1][1:]
           log = open("CHANGELOG.md", encoding="utf-8").read()
           body = re.search(r"^## \[" + re.escape(v) + r"\][^\n]*\n(.*?)(?=^## \[|^\[)", log, re.S | re.M).group(1)
-          body = re.sub(r"\]\((?!https?:|#)", "](https://github.com/amruth112/fraudurl-detector/blob/v" + v + "/", body)
+          body = re.sub(r"\]\((?!https?:|#)", "](https://github.com/Ayaanology/TaiTaiPhish/blob/v" + v + "/", body)
           print(body.strip())
           print(f"\n**Install:** `pip install fraudurl=={v}`, or download `fraudurl_standalone.py` below "
                 "(Python 3.9+, nothing else needed). Verify downloads against `SHA256SUMS`.")

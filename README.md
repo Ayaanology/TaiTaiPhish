@@ -1,8 +1,14 @@
+TaiTaiPhish
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Ayaanology/TaiTaiPhish/main/docs/assets/hero-light.svg" alt="TaiTaiPhish Banner" width="100%">
+</p>
+
 # TaiTaiPhish — Phishing Detection & Investigation Dashboard
 
 A web application for investigating potentially malicious URLs. TaiTaiPhish provides a React interface and a FastAPI backend around an integrated phishing-URL detection engine.
 
-> **Model provenance:** The detection engine and its trained model are based on the open-source `fraudurl` project by Amruthjithraj V.R. This repository's application/dashboard layer is an adaptation and extension; it does not claim authorship of the upstream model, its training data, or its published evaluation results. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+> **Model provenance:** The detection engine and its trained model are based on the open-source `fraudurl` project by Amruthjithraj V.R. This repository's application/dashboard layer is an adaptation and extension; it does not claim authorship of the upstream model, its training data, or its published evaluation results. See [THIRD_PARTY_NOTICES.md](https://github.com/amruth112/fraudurl-detector/blob/main/THIRD_PARTY_NOTICES.md).
 
 ## Application features
 - Individual URL scanning and verdict display.
@@ -44,4 +50,4 @@ The second iteration continues to use the same upstream detection engine. UI/bac
 - Do not deploy publicly with real user data until authentication, authorization, input validation, rate limiting, secrets handling, database access and HTTPS have been reviewed.
 
 ## Credits
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the upstream project, model and bundled-data notices.
+See [THIRD_PARTY_NOTICES.md](https://github.com/amruth112/fraudurl-detector/blob/main/THIRD_PARTY_NOTICES.md) for the upstream project, model and bundled-data notices.
